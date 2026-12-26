@@ -35,9 +35,8 @@
 | Project | Description | Tech | Status |
 | :--- | :--- | :--- | :---: |
 | [**binance-square-bot**](https://github.com/talhatools/binance-square-bot) | Autonomous multi-account crypto publishing bot with 1H/4H technical analysis, TradingView-style chart rendering, custom JSON themes, SQLite tracking & `$0` GitHub Actions automation. | Python, SQLite, Matplotlib, GitHub Actions | `Active` |
-| [**smart-cloth-shop**](https://github.com/talhatools/smart-cloth-shop) | Full web-based Cloth Shop Management System featuring inventory tracking, automated stock deduction, digital billing, print-ready invoices & sales analytics. | HTML, CSS, JavaScript | `Completed` |
+| [**smart-cloth-shop**](https://github.com/talhatools/smart-cloth-shop) | **Cloth Shop Management WebApp** featuring inventory tracking, automated stock deduction, digital billing, print-ready invoices & sales analytics. | HTML, CSS, JavaScript | `Completed` |
 | [**sportscalc-hub**](https://github.com/talhatools/sportscalc-hub) | Zero-build SaaS utility hub packing 7 interactive sports calculators & converters (Pitch Count, Golf Scramble, Wrestling Descent, Tennis UTR/NTRP, Track FAT & more). | HTML, CSS, JavaScript, SEO | `In Progress` |
-| [**urdu-ai-image-creator**](https://github.com/talhatools/urdu-ai-image-creator) | English & Urdu (RTL) stylized image generator web app with custom typography, themes, color controls & responsive social exports. | HTML, CSS, JavaScript, Node.js | `In Progress` |
 | [**tiktok-coin-spin**](https://github.com/talhatools/tiktok-coin-spin) | Interactive lucky coin spin web app with Basic and Advanced editions. | HTML, CSS, JavaScript | `Completed` |
 | [**antidetect-browser-ui**](https://github.com/talhatools/antidetect-browser-ui) | Frontend demonstration of an AdsPower-style browser profile management dashboard with proxy & fingerprint settings UI. | HTML, CSS, JavaScript | `UI Demo` |
 
